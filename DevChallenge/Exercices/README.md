@@ -26,3 +26,5 @@ Reprends les données après l’exercice 2. Tu dois avoir trois notes en Maths 
 3. Compare les deux résultats au tableau et explique lequel l’application affiche.
 
 **Vérification attendue** — Le trimestre 1 affiche **3,67** et la moyenne annuelle affichée est **4,11**. La moyenne directe des cinq notes donne **4,20**, car elle donne plus de poids à Maths, qui compte trois notes.
+
+Les fiches suivantes sont disponibles dans le [dossier des exercices](./).
