@@ -41,7 +41,7 @@ Le projet prend la forme d'un challenge de développement en équipe. Une applic
 
 ## 🧩 Challenges
 
-Deux [exercices de prise en main](DevChallenge/Exercices/README.md) permettent de vérifier les moyennes et de suivre l’enregistrement d’une note.
+Trois [exercices de prise en main](DevChallenge/Exercices/README.md) permettent de saisir des notes, de suivre leur enregistrement et de vérifier les moyennes.
 
 ### Challenge 1 — Organisation
 
