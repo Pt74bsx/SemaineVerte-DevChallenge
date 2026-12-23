@@ -146,7 +146,11 @@ flowchart TD
 - SQLite conserve les modules et les notes ;
 - les résultats sont renvoyés à l'interface.
 
-## 🧪 Vérifications recommandées
+## 🧪 Vérifications
+
+Depuis le dossier `DevChallenge`, exécute `npm test` avec Node.js 24. Ces tests vérifient l’affichage des modules et des moyennes avec des données simulées. Ils ne démarrent ni le serveur Express ni SQLite.
+
+Pour vérifier l’application manuellement :
 
 - ajout d'un module ;
 - ajout de plusieurs notes ;
@@ -171,15 +175,13 @@ flowchart TD
 ## ⚠️ Limites actuelles
 
 - projet de challenge, potentiellement incomplet ;
-- absence de suite de tests automatisés ;
-- script npm de test non configuré ;
 - validation et gestion des erreurs à renforcer ;
 - authentification non prévue ;
 - application destinée à un environnement pédagogique.
 
 ## 🔭 Améliorations possibles
 
-- ajouter des tests unitaires et d'intégration ;
+- ajouter des tests d’intégration pour l’API et SQLite ;
 - créer un script `npm start` ;
 - valider toutes les entrées côté serveur ;
 - ajouter la modification et la suppression ;
