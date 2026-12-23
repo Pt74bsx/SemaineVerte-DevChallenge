@@ -41,6 +41,8 @@ Le projet prend la forme d'un challenge de développement en équipe. Une applic
 
 ## 🧩 Challenges
 
+La [suite de 35 exercices](DevChallenge/Exercices/README.md) prolonge les challenges ci-dessous, de la prise en main à la vérification dans GitHub Actions.
+
 ### Challenge 1 — Organisation
 
 Séparer et afficher les notes par module.
